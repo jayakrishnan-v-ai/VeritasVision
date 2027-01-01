@@ -1,0 +1,12 @@
+event,version,status,activity,start_s,end_s,confidence,parent,reason
+1,1,active,skipping,0.00,1.24,0.899,0,first pass
+2,1,active,bending,1.24,1.80,0.549,0,first pass
+3,1,active,skipping,1.80,2.40,0.695,0,first pass
+4,1,active,jumping forward,2.40,4.24,0.856,0,first pass
+5,1,active,running,4.24,7.16,0.860,0,first pass
+6,1,active,waving two hands,7.16,7.48,0.542,0,first pass
+7,1,active,galloping sideways,7.48,8.80,0.810,0,first pass
+8,1,active,walking,8.80,9.36,0.581,0,first pass
+9,1,active,bending,9.36,11.40,0.915,0,first pass
+10,1,active,waving one hand,11.40,11.92,0.429,0,first pass
+11,1,active,jumping forward,11.92,13.48,0.934,0,first pass

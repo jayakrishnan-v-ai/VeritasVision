@@ -1,0 +1,4 @@
+Claim checking,Claims after checking,Claims checked,Stale claims left,Claims correct vs ground truth (%)
+No revalidation,678,0,132,54.3
+Re-verify every claim,641,678,0,62.2
+Interval-aware (proposed),641,412,0,62.2

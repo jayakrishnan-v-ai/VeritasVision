@@ -1,0 +1,9 @@
+Setting,Frame accuracy (%),Edit score (%),F1 at IoU 0.5 (%)
+Full proposed method,85.3,66.5,73.2
+Without confidence,84.9,66.4,71.9
+Without disagreement,85.0,64.6,71.7
+Without tracking break,84.5,65.0,72.0
+Without lost view,84.4,65.1,71.5
+No light correction in repair,85.5,67.2,73.7
+Light correction always on,85.5,66.7,73.0
+Repair windows not selected (16 24 32),83.8,66.8,74.9

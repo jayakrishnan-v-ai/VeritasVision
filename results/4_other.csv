@@ -1,0 +1,13 @@
+Measure,Value
+Calibration error before temperature scaling (%),5.35
+Calibration error after temperature scaling (%),3.75
+AUC of the doubt score for finding wrong frames,0.877
+Blocked view: frame accuracy before repair (%),41.2
+Blocked view: frame accuracy after repair (%),59.2
+Low light: frame accuracy before repair (%),67.3
+Low light: frame accuracy after repair (%),66.0
+Clean parts: frame accuracy before repair (%),88.8
+Clean parts: frame accuracy after repair (%),90.1
+Questions asked,297
+Answers fully correct before repair (%),55.2
+Answers fully correct after repair and revalidation (%),62.6

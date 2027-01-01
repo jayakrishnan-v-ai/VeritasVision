@@ -1,0 +1,6 @@
+Method,Frame accuracy (%),Edit score (%),F1 at IoU 0.5 (%),Re-check cost (% of full)
+First pass only,82.9,59.9,64.9,0.0
+Random intervals,83.5,61.5,67.5,29.7
+Confidence only,85.0,65.7,73.6,29.4
+Proposed repair,85.3,66.5,73.2,29.5
+Full re-check,86.0,69.1,76.3,99.6
